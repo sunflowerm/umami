@@ -13,7 +13,7 @@
 
 ## Traffic Notes
 - **10am crossing INTO JB**: Good timing. Monday morning rush (7-9am Malaysian commuters) is over. Expect ~30-45 min to clear customs.
-- **Returning to SG**: Avoid 6-8pm (workers heading home). Best to leave **after 8:30pm** or **before 5:30pm**.
+- **Returning to SG**: Avoid 6-8pm (workers heading home). Leaving **after 9pm** on a Monday = very smooth crossing.
 - Use Waze/Google Maps live traffic on the day. Check One Motoring CCTV for causeway queues.
 
 ---
@@ -24,16 +24,17 @@
 |------|----------|----------|
 | 10:00am | Depart Singapore via Woodlands Causeway | - |
 | ~10:45am | Clear customs, drive to Mount Austin | ~15 min drive to Austin Heights |
-| 11:00am - 12:00pm | Haircut | ONE THIRD Salon / 20's Hairstyle |
+| 11:00am - 12:00pm | Explore / walk around with girlfriend | Austin Heights area |
 | 12:00pm - 1:30pm | Lunch with girlfriend | Principle Cafe by T.A.M |
 | 1:30pm - 2:00pm | Drive to meeting cafe, settle in | 9% Coffee (Austin Crest) |
 | 2:00pm - 4:00pm | Online meeting | 9% Coffee (Austin Crest) |
-| 4:00pm - 5:00pm | Chill / explore / dessert with girlfriend | Walk around Mount Austin cafes |
+| 4:00pm - 5:00pm | Haircut (girlfriend can browse nearby shops/cafes) | ONE THIRD Salon / 20's Hairstyle |
 | 5:00pm - 6:00pm | Car wash | Big Car Wash (Bandar Baru Uda) |
 | 6:30pm - 8:00pm | Dinner | Warakuya Japanese / Uncle Don's |
-| 8:00pm - 8:15pm | Pump petrol (RON97 only!) | Petronas Bukit Chagar (near CIQ) |
-| ~8:15pm | Head to causeway | - |
-| ~8:45-9:15pm | Clear customs, back in SG | Monday night should be smooth |
+| 8:00pm - 9:00pm | Chill / dessert / walk around | Mount Austin area |
+| ~9:00pm | Pump petrol (RON97 only!) | Petronas Bukit Chagar (near CIQ) |
+| ~9:15pm | Head to causeway | - |
+| ~9:45-10:15pm | Clear customs, back in SG | Monday 9pm+ = very smooth |
 
 ---
 
